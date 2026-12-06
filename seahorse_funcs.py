@@ -97,7 +97,6 @@ SEAHORSE_FUNCS = {
     "سيهورس_جام_ستاتيليس_اكتيون_ستاتيليس_اكتيون_إلى_جسون": "seahorse.game.stateless_action.StatelessAction.to_json",
     "سيهورس_جام_ستاتيليس_اكتيون_ستاتيليس_اكتيون_جلب_ستاتيفول_اكتيون": "seahorse.game.stateless_action.StatelessAction.get_stateful_action",
     "سيهورس_جام_ستاتيليس_اكتيون_ستاتيليس_اكتيون_فروم_جسون": "seahorse.game.stateless_action.StatelessAction.from_json",
-    "سيهورس_جام_كوستوم_حالة_كوستوم_حالة": "seahorse.game.custom_stat.CustomStat",
     "سيهورس_جام_ماستير_جام_ماستير": "seahorse.game.master.GameMaster",
     "سيهورس_جام_ماستير_جام_ماستير_بلي_جام": "seahorse.game.master.GameMaster.play_game",
     "سيهورس_جام_ماستير_جام_ماستير_بلي_دومي_جام": "seahorse.game.master.GameMaster.play_dummy_game",
@@ -150,7 +149,7 @@ SEAHORSE_CONSTS = {
     "سيهورس_جام_ستاتيليس_اكتيون_TYPE_تشيكينج": "seahorse.game.stateless_action.TYPE_CHECKING",
 }
 
-IMPORT_MODULES = ['seahorse', 'seahorse.game.action', 'seahorse.game.custom_stat', 'seahorse.game.game_layout.board', 'seahorse.game.game_state', 'seahorse.game.io_stream', 'seahorse.game.master', 'seahorse.game.representation', 'seahorse.game.stateful_action', 'seahorse.game.stateless_action', 'seahorse.player.contrainers', 'seahorse.player.player', 'seahorse.player.proxies', 'seahorse.utils.custom_exceptions', 'seahorse.utils.gui_client', 'seahorse.utils.recorders', 'seahorse.utils.serializer']
+IMPORT_MODULES = ["seahorse", "seahorse.game.action", "seahorse.game.game_layout.board", "seahorse.game.game_state", "seahorse.game.io_stream", "seahorse.game.master", "seahorse.game.representation", "seahorse.game.stateful_action", "seahorse.game.stateless_action", "seahorse.player.contrainers", "seahorse.player.player", "seahorse.player.proxies", "seahorse.utils.custom_exceptions", "seahorse.utils.gui_client", "seahorse.utils.recorders", "seahorse.utils.serializer"]
 IMPORT_CHECK = r"(?<![\w.])(?:seahorse)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
