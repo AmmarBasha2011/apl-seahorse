@@ -1,0 +1,29 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "سيهورس_جام_كوستوم_حالة_كوستوم_حالة",
+   "path": "seahorse.game.custom_stat.CustomStat"
+  }
+ ],
+ "words_after": 135,
+ "funcs": 131,
+ "consts": 4,
+ "import_modules": [
+  "seahorse",
+  "seahorse.game.action",
+  "seahorse.game.game_layout.board",
+  "seahorse.game.game_state",
+  "seahorse.game.io_stream",
+  "seahorse.game.master",
+  "seahorse.game.representation",
+  "seahorse.game.stateful_action",
+  "seahorse.game.stateless_action",
+  "seahorse.player.contrainers",
+  "seahorse.player.player",
+  "seahorse.player.proxies",
+  "seahorse.utils.custom_exceptions",
+  "seahorse.utils.gui_client",
+  "seahorse.utils.recorders",
+  "seahorse.utils.serializer"
+ ]
+}
