@@ -24,7 +24,7 @@ pip install seahorse
 
 ## الكلمات اللي بتضيفها
 
-**136 عنصراً عربياً** (الدوال: 132، الثوابت: 4).
+**135 عنصراً عربياً** (الدوال: 131، الثوابت: 4).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -116,7 +116,6 @@ pip install seahorse
 | `سيهورس_جام_ستاتيليس_اكتيون_ستاتيليس_اكتيون_إلى_جسون` | `seahorse.game.stateless_action.StatelessAction.to_json` | دالة |
 | `سيهورس_جام_ستاتيليس_اكتيون_ستاتيليس_اكتيون_جلب_ستاتيفول_اكتيون` | `seahorse.game.stateless_action.StatelessAction.get_stateful_action` | دالة |
 | `سيهورس_جام_ستاتيليس_اكتيون_ستاتيليس_اكتيون_فروم_جسون` | `seahorse.game.stateless_action.StatelessAction.from_json` | دالة |
-| `سيهورس_جام_كوستوم_حالة_كوستوم_حالة` | `seahorse.game.custom_stat.CustomStat` | دالة |
 | `سيهورس_جام_ماستير_جام_ماستير` | `seahorse.game.master.GameMaster` | دالة |
 | `سيهورس_جام_ماستير_جام_ماستير_بلي_جام` | `seahorse.game.master.GameMaster.play_game` | دالة |
 | `سيهورس_جام_ماستير_جام_ماستير_بلي_دومي_جام` | `seahorse.game.master.GameMaster.play_dummy_game` | دالة |
