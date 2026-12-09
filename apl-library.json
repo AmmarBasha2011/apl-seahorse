@@ -1,20 +1,20 @@
 {
-  "name": "seahorse",
-  "package": "seahorse",
-  "version": "1.0.0",
-  "title": "مكتبة seahorse — مكتبة seahorse للغة APL للغة APL",
-  "description": "مكتبة seahorse للغة APL. كلمات عربية للغة APL تلف حزمة seahorse.",
-  "entry": "seahorse_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "seahorse"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "seahorse"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-seahorse"
+ "name": "seahorse",
+ "package": "seahorse",
+ "version": "1.0.0",
+ "title": "مكتبة seahorse للغة APL",
+ "description": "مكتبة seahorse للغة APL. كلمات عربية للغة APL تلف حزمة seahorse.",
+ "entry": "seahorse_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "seahorse"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "seahorse"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-seahorse"
 }
