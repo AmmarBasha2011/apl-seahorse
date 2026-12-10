@@ -3,7 +3,7 @@
  "package": "seahorse",
  "version": "1.0.0",
  "title": "مكتبة seahorse للغة APL",
- "description": "مكتبة seahorse للغة APL. كلمات عربية للغة APL تلف حزمة seahorse.",
+ "description": "واجهات لتشغيل الوسائط عبر وكلاء بأسماء عربية: المشغّل والتحكّم.",
  "entry": "seahorse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
